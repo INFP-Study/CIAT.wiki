@@ -1,2 +1,3 @@
 # 백엔드
-* [response code](https://github.com/INFP-Study/CIAT/wiki/api_response_code)
+* [응답 http 코드](https://github.com/INFP-Study/CIAT/wiki/api_response_code)
+* [api 스펙](https://github.com/INFP-Study/CIAT/wiki/api_spec)
