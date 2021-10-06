@@ -1,2 +1,2 @@
 # 백엔드
-* [response code](Backend/api_response_code.md)
+* [response code](https://github.com/INFP-Study/CIAT/wiki/api_response_code)
