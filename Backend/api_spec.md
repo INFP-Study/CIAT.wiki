@@ -25,7 +25,7 @@
 
 <br>
 
-# 카테고리 API
+# [카테고리 API](#카테고리-api)
 ## 카테고리 조회
 * api: /category/{category_id}
 * http method: GET
