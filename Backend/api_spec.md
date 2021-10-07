@@ -1,10 +1,17 @@
 - [개요](#개요)
 - [회원 API](#회원-api)
-- [게시판 API](#게시판-api)
-  - [게시판 조회](#게시판-조회)
-  - [게시판 생성](#게시판-생성)
-  - [게시판 수정](#게시판-수정)
-  - [게시판 삭제](#게시판-삭제)
+- [카테고리 API](#카테고리-api)
+  - [카테고리 조회](#카테고리-조회)
+  - [카테고리 생성](#카테고리-생성)
+  - [카테고리 수정](#카테고리-수정)
+  - [카테고리 삭제](#카테고리-삭제)
+- [커뮤니티 피드 게시판 API](#커뮤니티-api)
+  - [커뮤니티 게시판 조회](#커뮤니티-전체조회)
+  - [커뮤니티 회원별 게시판 조회](#커뮤니티-회원전체조회)
+  - [커뮤니티 특정 게시물 조회](#커뮤니티-특정조회)
+  - [커뮤니티 게시물 작성](#커뮤니티-작성)
+  - [커뮤니티 게시물 수정](#커뮤니티-수정)
+  - [커뮤니티 게시물 삭제](#커뮤니티-삭제)
 
 <br>
 
@@ -18,17 +25,17 @@
 
 <br>
 
-# 게시판 API
-## 게시판 조회
-* api: /boards/{board_id}
+# 카테고리 API
+## 카테고리 조회
+* api: /category/{category_id}
 * http method: GET
 * 요청 헤더
 ```json
 Content-Type: application/json;charset=UTF-8
 ```
 
-## 게시판 생성
-* api: /boards
+## 카테고리 생성
+* api: /category
 * http method: POST
 * 요청 헤더
 ```json
@@ -42,8 +49,8 @@ Authorization: "bearer <토큰>"
 }
 ```
 
-## 게시판 수정
-* api: /boards/{board_id}
+## 카테고리 수정
+* api: /category/{category_id}
 * http method: PUT
 * 요청 헤더
 ```json
@@ -57,8 +64,8 @@ Authorization: "bearer <토큰>"
 }
 ```
 
-## 게시판 삭제
-* api: /boards/{board_id}
+## 카테고리 삭제
+* api: /category/{category_id}
 * http method: DELETE
 * 요청 헤더
 ```json
