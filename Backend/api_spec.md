@@ -48,8 +48,9 @@ Content-Type: application/json;charset=UTF-8
 ```
 * 성공 응답
 ```json
+201 CREATED
 {
-  "id": "1" # 생성 id
+  "id": "1" ; 생성 id
 }
 ```
 
