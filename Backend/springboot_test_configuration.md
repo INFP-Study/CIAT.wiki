@@ -38,9 +38,23 @@ testImplementation 'org.springframework.boot:spring-boot-starter-test'
 # 테스트코드
 * @SpringbootTest 애노테이션과 스프링프로파일 설정
 ```java
-@SpringBootTest(properties = "spring.config.location=classpath:application-test.yml")
+@ActiveProfiles("test")
+@SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
 class AccountServiceTest {
     ...
+}
+```
+
+* mockmvc 예제
+```java
+@ActiveProfiles("test")
+@SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
+@AutoConfigureMockMvc
+class AccountServiceTest {
+    @Autowired
+    private MockMvc mockMvc;
+
+	...
 }
 ```
 
