@@ -74,7 +74,7 @@ Authorization: "bearer <토큰>"
 ```
 
 <br>
-# 커뮤니티 피드 게시판 API
+# [커뮤니티 피드 게시판 API](#커뮤니티-api)
 ## 커뮤니티 게시판 조회
 * api: /board
 * http method: GET
