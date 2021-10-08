@@ -7,7 +7,7 @@
   - [카테고리 삭제](#카테고리-삭제)
 - [커뮤니티 피드 게시판 API](#커뮤니티-api)
   - [커뮤니티 게시판 조회](#커뮤니티-전체조회)
-  - [커뮤니티 회원별 게시판 조회](#커뮤니티-회원전체조회)
+  - [커뮤니티 특정 회원 게시판 조회](#커뮤니티-회원게시판조회)
   - [커뮤니티 특정 게시물 조회](#커뮤니티-특정조회)
   - [커뮤니티 게시물 작성](#커뮤니티-작성)
   - [커뮤니티 게시물 수정](#커뮤니티-수정)
@@ -66,6 +66,72 @@ Authorization: "bearer <토큰>"
 
 ## 카테고리 삭제
 * api: /category/{category_id}
+* http method: DELETE
+* 요청 헤더
+```json
+Content-Type: application/json;charset=UTF-8
+Authorization: "bearer <토큰>"
+```
+
+<br>
+# 커뮤니티 피드 게시판 API
+## 커뮤니티 게시판 조회
+* api: /board
+* http method: GET
+* 요청 헤더
+```json
+Content-Type: application/json;charset=UTF-8
+```
+
+## 커뮤니티 회원별 게시판 조회
+* api: /board/{account_id}
+* http method: GET
+* 요청 헤더
+```json
+Content-Type: application/json;charset=UTF-8
+```
+
+## 커뮤니티 특정 게시물 조회
+* api: /board/{board_id}
+* http method: GET
+* 요청 헤더
+```json
+Content-Type: application/json;charset=UTF-8
+```
+
+## 커뮤니티 게시물 작성
+* api: /board
+* http method: POST
+* 요청 헤더
+```json
+Content-Type: application/json;charset=UTF-8
+Authorization: "bearer <토큰>"
+```
+* request_body
+```json
+{
+    "content": "",
+    "account": {}
+}
+```
+
+## 커뮤니티 게시물 수정
+* api: /board/{board_id}
+* http method: PUT
+* 요청 헤더
+```json
+Content-Type: application/json;charset=UTF-8
+Authorization: "bearer <토큰>"
+```
+* request_body
+```json
+{
+    "content": "",
+}
+```
+
+## 커뮤니티 게시물 삭제
+* api: /board/{board_id}
 * http method: DELETE
 * 요청 헤더
 ```json
