@@ -1,7 +1,8 @@
 - [개요](#개요)
 - [회원 API](#회원-api)
-  - [회원 전체 조회](#회원-전체-조회)
   - [회원가입](#회원가입)
+  - [로그인](#로그인)
+  - [로그아웃](#로그아웃)
 - [카테고리 API](#카테고리-api)
   - [카테고리 조회](#카테고리-조회)
   - [카테고리 생성](#카테고리-생성)
@@ -23,14 +24,6 @@
 <br>
 
 # 회원 API
-## 회원 전체 조회
-* api: /users
-* http method: GET
-* 요청 헤더
-```json
-Content-Type: application/json;charset=UTF-8
-```
-
 ## 회원가입
 * api: /signup
 * http method: POST
@@ -52,6 +45,42 @@ Content-Type: application/json;charset=UTF-8
 {
   "id": "1" ; 생성 id
 }
+```
+
+## 로그인
+* api: /signin
+* http method: POST
+* 요청 헤더
+```json
+Content-Type: application/json;charset=UTF-8
+```
+* request_body
+```json
+{
+    "email": "hello@world.com",
+    "password": "password",
+}
+```
+* 성공 응답
+```json
+200 OK
+```
+
+## 로그아웃
+* api: /logout
+* http method: POST
+* 요청 헤더
+```json
+Content-Type: application/json;charset=UTF-8
+```
+* request_body
+```json
+{
+}
+```
+* 성공 응답
+```json
+200 OK
 ```
 
 <br>
