@@ -105,7 +105,8 @@ Authorization: "bearer <토큰>"
 * request_body
 ```json
 {
-    "title": "",
+    "name": "",
+    "parentId": 0L
 }
 ```
 
@@ -120,7 +121,8 @@ Authorization: "bearer <토큰>"
 * request_body
 ```json
 {
-    "title": "",
+    "name": "",
+    "parentId": ""
 }
 ```
 
