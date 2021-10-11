@@ -87,7 +87,7 @@ Content-Type: application/json;charset=UTF-8
 
 # [카테고리 API](#카테고리-api)
 ## 카테고리 조회
-* api: /category/{category_id}
+* api: /category
 * http method: GET
 * 요청 헤더
 ```json
