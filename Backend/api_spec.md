@@ -52,15 +52,20 @@ Content-Type: application/json;charset=UTF-8
 * http method: POST
 * 요청 헤더
 ```json
-Content-Type: application/json;charset=UTF-8
+Content-Type: application/x-www-form-urlencoded;charset=UTF-8
 ```
-* request_body
+* request_body: form-data
 ```json
-{ }
+{
+  "email": "",
+  "password": ""
+}
 ```
 * 성공 응답
   * status_code: 200 OK
   * cookie: 세션id가 JSESSIONID로 리턴
+* 실패 응답
+  * status_code: 401 Unauthorized
 
 
 ## 로그아웃
