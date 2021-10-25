@@ -97,7 +97,7 @@ Content-Type: application/json;charset=UTF-8
 * 요청 헤더
 ```json
 Content-Type: application/json;charset=UTF-8
-Authorization: "bearer <토큰>"
+cookie: "JESSIONID: <id>"
 ```
 * request_body
 ```json
@@ -113,7 +113,7 @@ Authorization: "bearer <토큰>"
 * 요청 헤더
 ```json
 Content-Type: application/json;charset=UTF-8
-Authorization: "bearer <토큰>"
+cookie: "JESSIONID: <id>"
 ```
 * request_body
 ```json
@@ -129,7 +129,7 @@ Authorization: "bearer <토큰>"
 * 요청 헤더
 ```json
 Content-Type: application/json;charset=UTF-8
-Authorization: "bearer <토큰>"
+cookie: "JESSIONID: <id>"
 ```
 
 <br>
@@ -165,7 +165,7 @@ Content-Type: application/json;charset=UTF-8
 * 요청 헤더
 ```json
 Content-Type: application/json;charset=UTF-8
-Authorization: "bearer <토큰>"
+cookie: "JESSIONID: <id>"
 ```
 * request_body
 ```json
@@ -181,7 +181,7 @@ Authorization: "bearer <토큰>"
 * 요청 헤더
 ```json
 Content-Type: application/json;charset=UTF-8
-Authorization: "bearer <토큰>"
+cookie: "JESSIONID: <id>"
 ```
 * request_body
 ```json
@@ -196,5 +196,5 @@ Authorization: "bearer <토큰>"
 * 요청 헤더
 ```json
 Content-Type: application/json;charset=UTF-8
-Authorization: "bearer <토큰>"
+cookie: "JESSIONID: <id>"
 ```
