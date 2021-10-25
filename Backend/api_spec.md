@@ -48,7 +48,7 @@ Content-Type: application/json;charset=UTF-8
 ```
 
 ## 로그인
-* api: /signin
+* api: /login
 * http method: POST
 * 요청 헤더
 ```json
@@ -56,15 +56,12 @@ Content-Type: application/json;charset=UTF-8
 ```
 * request_body
 ```json
-{
-    "email": "hello@world.com",
-    "password": "password",
-}
+{ }
 ```
 * 성공 응답
-```json
-200 OK
-```
+  * status_code: 200 OK
+  * cookie: 세션id가 JSESSIONID로 리턴
+
 
 ## 로그아웃
 * api: /logout
