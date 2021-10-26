@@ -25,7 +25,7 @@
 
 # 회원 API
 ## 회원가입
-* api: /signup
+* api: /user/signup
 * http method: POST
 * 요청 헤더
 ```json
