@@ -50,10 +50,6 @@ Content-Type: application/json;charset=UTF-8
 ## 로그인
 * api: /login
 * http method: POST
-* 요청 헤더
-```json
-Content-Type: application/x-www-form-urlencoded;charset=UTF-8
-```
 * request_body: form-data
 ```json
 {
