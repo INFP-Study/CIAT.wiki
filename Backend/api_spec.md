@@ -15,7 +15,9 @@
   - [커뮤니티 게시물 작성](#커뮤니티-게시물-작성)
   - [커뮤니티 게시물 수정](#커뮤니티-게시물-수정)
   - [커뮤니티 게시물 삭제](#커뮤니티-게시물-삭제)
-
+- [산림청 국립수목원_식물자원 서비스 API]
+  - [식물 도감 목록 검색]
+  - [식물 도감 상세정보 조회]
 <br>
 
 # 개요
@@ -199,3 +201,21 @@ cookie: "JESSIONID: <id>"
 Content-Type: application/json;charset=UTF-8
 cookie: "JESSIONID: <id>"
 ```
+
+## 산림청 식물도감 목록 검색
+* api: /plntIlstrSearch
+* request_body
+```json
+{
+  "st": "1",
+  "sw": "",
+  "numOfRows": "10",
+  "pageNo": "1"
+}
+```
+
+## 산림청 식물도감 상세정보 조회
+* api: /plntIlstrInfo?q1=?
+* request_heder 도감번호
+
+https://www.data.go.kr/iim/api/selectAPIAcountView.do
