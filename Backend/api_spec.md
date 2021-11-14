@@ -206,7 +206,7 @@ cookie: "JESSIONID: <id>"
 
 # [산림청 국립수목원_식물자원 서비스 API](#산림청-api)
 
-## 산림청 식물도감 목록 검색(#식물 도감 목록 검색)
+## 식물 도감 목록 검색(#식물 도감 목록 검색)
 * api: /plntIlstrSearch
 * request_body
 ```json
@@ -218,7 +218,7 @@ cookie: "JESSIONID: <id>"
 }
 ```
 
-## 산림청 식물도감 상세정보 조회(#식물 도감 상세정보 조회)
+## 식물 도감 상세정보 조회(#식물 도감 상세정보 조회)
 * api: /plntIlstrInfo?q1=?
 * request_heder 도감번호
 
