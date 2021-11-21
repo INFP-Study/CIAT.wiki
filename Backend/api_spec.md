@@ -27,7 +27,7 @@
 
 # 회원 API
 ## 회원가입
-* api: /user/signup
+* api: /api/v1/user/signup
 * http method: POST
 * 요청 헤더
 ```json
@@ -50,7 +50,7 @@ Content-Type: application/json;charset=UTF-8
 ```
 
 ## 로그인
-* api: /login
+* api: /api/v1/user/login
 * http method: POST
 * request_body: form-data
 ```json
@@ -67,7 +67,7 @@ Content-Type: application/json;charset=UTF-8
 
 
 ## 로그아웃
-* api: /logout
+* api: /api/v1/user/logout
 * http method: POST
 * 요청 헤더
 ```json
