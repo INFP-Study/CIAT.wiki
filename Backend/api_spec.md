@@ -69,15 +69,7 @@ Content-Type: application/json;charset=UTF-8
 ## 로그아웃
 * api: /api/v1/user/logout
 * http method: POST
-* 요청 헤더
-```json
-Content-Type: application/json;charset=UTF-8
-```
-* request_body
-```json
-{
-}
-```
+
 * 성공 응답
 ```json
 200 OK
