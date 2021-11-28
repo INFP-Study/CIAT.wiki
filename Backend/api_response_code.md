@@ -88,11 +88,6 @@ HTTP/1.1 400 Bad Request
 
 <br>
 
-# jwt토큰이 없는 경우
-* 요청에 jwt토큰이 필요한데 요청에 jwt토큰이 없다면 401(Unauthorized)
-
-<br>
-
 # 권한 오류
 * api를 실행할 권한이 없으면 403(Forbidden)
 
