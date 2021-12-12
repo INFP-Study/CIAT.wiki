@@ -50,9 +50,9 @@ Content-Type: application/json;charset=UTF-8
 ```
 
 ## 로그인
-* api: /api/v1/user/login
+* api: /api/v1/user/signin
 * http method: POST
-* request_body: form-data
+* request_body: json
 ```json
 {
   "email": "",
@@ -61,12 +61,12 @@ Content-Type: application/json;charset=UTF-8
 ```
 * 성공 응답
   * status_code: 200 OK
-  * cookie: 세션id가 JSESSIONID로 리턴
+  * header Authorization bearer return
 * 실패 응답
   * status_code: 401 Unauthorized
 
 
-## 로그아웃
+## 로그아웃 (to do)
 * api: /api/v1/user/logout
 * http method: POST
 
