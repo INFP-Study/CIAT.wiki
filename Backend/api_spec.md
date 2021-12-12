@@ -61,7 +61,7 @@ Content-Type: application/json;charset=UTF-8
 ```
 * 성공 응답
   * status_code: 200 OK
-  * header Authorization bearer return
+  * header: Authorization bearer return
 * 실패 응답
   * status_code: 401 Unauthorized
 
