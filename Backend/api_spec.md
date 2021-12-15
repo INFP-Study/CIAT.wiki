@@ -16,8 +16,8 @@
   - [커뮤니티 게시물 수정](#커뮤니티-게시물-수정)
   - [커뮤니티 게시물 삭제](#커뮤니티-게시물-삭제)
 - [산림청 국립수목원_식물자원 서비스 API](#산림청-api)
-  - [식물 도감 목록 검색](#식물-도감-목록-검색)
-  - [식물 도감 상세정보 조회](#식물-도감-상세정보-조회)
+  - [실내정원용 식물 목록](#실내정원용-식물-목록)
+  - [실내정원용 식물 상세](#실내정원용-식물-상세)
 <br>
 
 # 개요
@@ -199,19 +199,21 @@ cookie: "JESSIONID: <id>"
 # [산림청 국립수목원_식물자원 서비스 API]
 
 ## 식물 도감 목록 검색
-* api: /plntIlstrSearch
+* api: /gardenList
 * request_body
 ```json
 {
-  "st": "1",
-  "sw": "",
-  "numOfRows": "10",
-  "pageNo": "1"
+  "sType" : (한명 : sPlntbneNm, 식물명 : sCntntsSj, 영명 : sPlntzrNm)
+  "sText" : (검색어)
+  "word" : (ㄱ & ㄴ & A & B)
 }
 ```
 
 ## 식물 도감 상세정보 조회
-* api: /plntIlstrInfo?q1=?
-* request_heder 도감번호
+* api: /gardenDtl/{cntntsNo}
+* request_heder 컨텐츠번호
 
-https://www.data.go.kr/iim/api/selectAPIAcountView.do
+- 샘플화면 
+http://api.nongsaro.go.kr/sample/rest/garden/gardenList.jsp
+- 매뉴얼 다운로드
+https://www.nongsaro.go.kr/portal/ps/psn/psnj/openApiLst.ps?menuId=PS65428&pageIndex=1&pageSize=&sLclasCode=691005&sText=실내
